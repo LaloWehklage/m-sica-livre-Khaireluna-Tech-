@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Música Livre Khaireluna — Buscar, ouvir e baixar MP3</title>
+<meta name="description" content="Busque músicas livres online, ouça a prévia, baixe em MP3 e salve no pendrive. Sem YouTube, sem música comercial.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topo">
+  <div class="container topo-interno">
+    <div class="marca">
+      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#4A1D6B"/><path d="M42 12a20 20 0 1 0 12 28A16 16 0 0 1 42 12z" fill="#C9A227"/><circle cx="24" cy="22" r="2" fill="#14B8A6"/><circle cx="38" cy="44" r="2" fill="#14B8A6"/><circle cx="20" cy="40" r="1.6" fill="#fff"/></svg>
+      <div>
+        <h1>Música Livre <span>Khaireluna</span></h1>
+        <p>Buscar online, ouvir e baixar MP3 de música livre</p>
+      </div>
+    </div>
+    <div class="pendrive-status" id="pendriveStatus">Pendrive não escolhido</div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <h2>Como funciona</h2>
+    <p>Digite o que você procura, ouça a prévia e baixe o MP3. O arquivo é seu: depois dá para copiar para o pendrive e ouvir offline em qualquer lugar. Este app só busca música livre e de domínio público, do Internet Archive — não baixa música do YouTube nem música comercial.</p>
+    <div class="passos">
+      <div class="passo"><strong>1. Buscar</strong><span>Pesquise online no Archive.org</span></div>
+      <div class="passo"><strong>2. Ouvir</strong><span>Toque a prévia antes de baixar</span></div>
+      <div class="passo"><strong>3. Baixar</strong><span>MP3 direto, ou salvo no pendrive</span></div>
+    </div>
+  </section>
+
+  <section class="busca-caixa">
+    <form id="formBusca">
+      <label for="campoBusca">Buscar música livre</label>
+      <div class="busca-linha">
+        <input id="campoBusca" type="search" placeholder="Ex.: jazz, lofi, piano, clássica, meditação..." autocomplete="off" required>
+        <button type="submit" class="btn-primario">Buscar</button>
+      </div>
+    </form>
+    <div class="atalhos" id="atalhos">
+      <button type="button" data-q="lofi">lofi</button>
+      <button type="button" data-q="jazz">jazz</button>
+      <button type="button" data-q="piano clássico">piano clássico</button>
+      <button type="button" data-q="eletrônica instrumental">eletrônica</button>
+      <button type="button" data-q="meditação relaxante">meditação</button>
+      <button type="button" data-q="rock instrumental">rock instrumental</button>
+    </div>
+    <p class="aviso" id="statusBusca">Carregando sugestões...</p>
+  </section>
+
+  <section>
+    <div class="secao-titulo">
+      <h2>Resultados</h2>
+      <span id="contador">0 músicas</span>
+    </div>
+    <div class="resultados" id="resultados"></div>
+  </section>
+
+  <section class="pendrive">
+    <h2>Salvar no pendrive</h2>
+    <p>No computador, com Chrome ou Edge, você pode escolher a pasta do pendrive uma vez e salvar direto lá. No celular ou em outro navegador, baixe o MP3 e copie da pasta Downloads para o pendrive com o app Arquivos.</p>
+    <div class="pendrive-acoes">
+      <button type="button" class="btn-primario" id="btnEscolherPendrive">Escolher pasta do pendrive</button>
+      <button type="button" class="btn-secundario" id="btnExportarTudo">Salvar minha lista no pendrive</button>
+      <button type="button" class="btn-secundario" id="btnLimparLista">Limpar minha lista</button>
+    </div>
+    <p class="aviso" id="statusPendrive">Nenhuma pasta escolhida ainda. Sem ela, o botão Baixar salva na pasta Downloads e você copia depois.</p>
+    <h3>Minha lista</h3>
+    <ul class="minha-lista" id="minhaLista"><li class="vazio">Nenhuma música salva ainda. Use “Salvar na lista” em um resultado.</li></ul>
+  </section>
+
+  <section class="outras-fontes">
+    <h2>Outras fontes de música livre</h2>
+    <p>Se não achou aqui, busque também nestes sites. Eles são gratuitos e legais, mas o download é feito no site deles:</p>
+    <div class="fontes">
+      <a class="fonte" href="https://pixabay.com/music/" target="_blank" rel="noopener"><strong>Pixabay Music</strong><span>MP3 grátis, sem cadastro na maioria das faixas</span></a>
+      <a class="fonte" href="https://freemusicarchive.org/" target="_blank" rel="noopener"><strong>Free Music Archive</strong><span>Licenças variam por faixa — confira antes de usar</span></a>
+      <a class="fonte" href="https://www.youtube.com/audiolibrary" target="_blank" rel="noopener"><strong>Biblioteca de Áudio do YouTube</strong><span>Músicas gratuitas para usar em vídeos</span></a>
+    </div>
+    <p class="aviso">O download offline do YouTube Music Premium não gera arquivo MP3 e não pode ser exportado para pendrive — ele fica só dentro do app.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p><strong>Khaireluna Tech</strong> — Música Livre. Fontes: Internet Archive (archive.org), Pixabay Music e Free Music Archive. Respeite a licença de cada faixa.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
